@@ -1,0 +1,127 @@
+.background-image1 {
+    background-image: url('58d0e0f.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100hv;
+}
+
+/* For small screens (phones) */
+@media (max-width: 576px) {
+    .background-image1 {
+        background-position: center top; /* show the most important part */
+        min-height: 70vh; /* reduce height for small screens */
+    }
+}
+
+/* For medium screens (tablets) */
+@media (min-width: 577px) and (max-width: 991px) {
+    .background-image1 {
+        background-position: center center;
+        min-height: 80vh;
+    }
+}
+
+/* For large screens (desktops and up) */
+@media (min-width: 992px) {
+    .background-image1 {
+        background-position: center;
+        min-height: 100vh;
+    }
+}
+
+/* CSS */
+.new {
+ background-color: rgba(24, 23, 23, 0.322);
+  border: 2px solid rgba(56, 46, 46, 0.13);
+  color: white;
+  padding:5px 25px;
+  text-align: center;
+  text-decoration: none;
+  font-size: 16px;
+   box-shadow: inset 0 4px 8px rgba(243, 130, 23, 0.89);
+  border-radius: 30px;
+}
+.yellow h2{
+   font-weight: bold;
+   font-size: 100px;
+}
+.btn1{
+    background: linear-gradient(90deg, #fc7724, #fe402d);
+border: transparent;
+padding: 10px 20px;
+border-radius: 6px;
+color: white;
+font-weight: bold;
+
+}
+
+.btn1:hover {
+  background: linear-gradient(90deg, #fc7724, #fe402d);
+  transform: translateY(-3px);
+}
+.btn2{
+    background-color: #131110;
+    border: transparent;
+padding: 10px 20px;
+border-radius: 6px;
+color: white;
+font-weight: bold;
+
+} 
+.btn2:hover{
+    background-color: #131110;
+    transform: translateY(-3px);
+}
+.logo-marquee {
+  overflow: hidden;
+  white-space: nowrap;
+  background: #000; /* optional background color */
+  padding: 20px 0;
+}
+
+.marquee-container {
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+
+.marquee-track {
+  display: flex;
+  gap: 60px;
+  animation: scroll 25s linear infinite;
+}
+
+.marquee-track img {
+  width: 80px;
+  height: auto;
+  opacity: 0.8;
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.marquee-track img:hover {
+  transform: scale(1.1);
+  opacity: 1;
+}
+
+/* Animation */
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .marquee-track {
+    gap: 40px;
+    animation-duration: 20s;
+  }
+
+  .marquee-track img {
+    width: 60px;
+  }
+}
